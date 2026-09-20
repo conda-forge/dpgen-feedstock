@@ -1,5 +1,5 @@
 {% set name = "dpgen" %}
-{% set version = "0.13.3" %}
+{% set version = "0.14.0" %}
 {% set python_min = "3.9" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/deepmodeling/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: c07bfb06601802d01c01ffec47a219913424a41eaa77d8d7c1fc977fd60778f1
+  sha256: 1e2fb710cbd126f162d3f83bede2f41611e9e733818d99a153f4b8259701c9c5
 
 build:
   number: 0
